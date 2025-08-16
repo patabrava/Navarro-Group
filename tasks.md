@@ -546,32 +546,6 @@ This document contains a granular, step-by-step task list for building the MVP o
 
 ---
 
-## Phase 10: Analytics Integration
-
-### Task 10.1: Add Analytics Provider
-**Objective**: Integrate analytics tracking
-**Start**: 404 page exists
-**End**: Analytics events fire correctly
-**Test**: Trigger and verify all tracking events
-
-- Add analytics provider to root layout
-- Configure Plausible or GTM based on env vars
-- Test event firing for nav clicks, form interactions
-- Verify mailto_initiated event works
-
-### Task 10.2: Add Event Tracking
-**Objective**: Implement all required analytics events
-**Start**: Analytics provider works
-**End**: All PRD events tracked
-**Test**: Verify nav_quote_click, hero_quote_click, quote_form_opened, mailto_initiated
-
-- Add event tracking to header CTA
-- Add event tracking to hero CTA
-- Add event tracking to quote form focus
-- Add event tracking to mailto link click
-
----
-
 ## Phase 11: Responsive Design and Accessibility
 
 ### Task 11.1: Mobile Header and Navigation
